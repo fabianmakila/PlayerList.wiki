@@ -73,7 +73,7 @@ scoreBoard:
 These options reflect the same settings that would otherwise be available for vanilla scoreboard teams.
 
 Example settings:
-```
+```yaml
 scoreBoard:
   ...
   team:
