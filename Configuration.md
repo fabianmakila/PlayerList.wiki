@@ -68,3 +68,17 @@ scoreBoard:
     sorters:
     - PLACEHOLDER:DESCENDING:<player_name>
 ```
+
+### Team options
+These options reflect the same settings that would otherwise be available for vanilla scoreboard teams.
+
+Example settings:
+```
+scoreBoard:
+  ...
+  team:
+    ...
+    collisions: true
+    deathMessages: true
+    nameTags: true
+```
