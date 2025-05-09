@@ -10,19 +10,19 @@ footer:
 - 'This uses MiniPlaceholders to show player ping -> <player_ping>'
 ```
 
-### Playerlist name
+## Custom name
 The option `player-list-name` can be used to change the name shown in the player list.
-This is perfect for example displaying prefixes and suffixes.
+This is perfect, for example, displaying prefixes and suffixes.
 
 Example custom name:
 ```yaml
 player-list-name: <luckperms_prefix><player_name>
 ```
 
-## Sorters
+## Sorting
 You can sort the player list by defining sorters in the `sorters` configuration section.
 
-Example:
+Example sorting configuration:
 ```yaml
 sorters:
 - type: LUCKPERMS
@@ -33,6 +33,8 @@ sorters:
   placeholder: <player_name>
   case-sensitive: false
 ```
+
+The example above is a very common setup where you first sort the players by prefix weight and then by the player names.
 
 The order can be either `ASCENDING` or `DESCENDING`.
 
@@ -48,13 +50,22 @@ sorters:
 ```
 
 #### Placeholder
-The placeholder sorter currently only supports MiniPlaceholders.
+The placeholder sorter supports both MiniMessage and PlaceholderAPI placeholders.
 
-In this example we sort the players in the descending player name order.
+MiniPlaceholders example:
 ```yaml
 sorters:
 - type: PLACEHOLDER
   order: ASCENDING
   placeholder: <player_name>
+  case-sensitive: false
+```
+
+PlaceholderAPI example:
+```yaml
+sorters:
+- type: PLACEHOLDER
+  order: ASCENDING
+  placeholder: %player_name%
   case-sensitive: false
 ```
